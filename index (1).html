@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A Little Book About You ♡</title>
+  <meta name="theme-color" content="#f6c9d4">
+  <meta name="description" content="A little digital scrapbook, made with love.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body class="is-locked">
+
+<!-- =====================================================================
+     SVG SPRITE — every little illustration lives here and is reused with
+     <svg><use href="#i-name"/></svg>
+     ===================================================================== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></symbol>
+
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5c.7 5.2 2.6 8.9 10.5 10.5-7.9 1.6-9.8 5.3-10.5 10.5C11.3 17.3 9.4 13.6 1.5 12 9.4 10.4 11.3 6.7 12 1.5z"/></symbol>
+
+    <symbol id="i-note" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></symbol>
+    <symbol id="i-speaker" viewBox="0 0 24 24"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></symbol>
+    <symbol id="i-speaker-off" viewBox="0 0 24 24"><path fill="currentColor" d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></symbol>
+    <symbol id="i-chev-l" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
+
+    <!-- tulip: colour comes from CSS "color" -->
+    <symbol id="i-tulip" viewBox="0 0 60 120">
+      <path d="M30 56 C30 80 30 100 30 118" stroke="#7d9a6a" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M30 108 C14 104 8 86 10 68 C22 74 30 90 30 108z" fill="#8fae7a"/>
+      <path d="M30 112 C46 106 52 90 50 74 C38 80 30 96 30 112z" fill="#7d9a6a"/>
+      <path d="M11 24 C11 46 19 60 30 60 C41 60 49 46 49 24 C43 30 38 26 36 14 C33 23 27 23 24 14 C22 26 17 30 11 24z" fill="currentColor"/>
+      <path d="M30 60 C23 49 21 34 26 17 C28 24 32 24 34 17 C39 34 37 49 30 60z" fill="#fff" opacity=".28"/>
+      <path d="M16 30 C17 44 22 54 28 58" stroke="#fff" stroke-width="1.6" fill="none" opacity=".35" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- lily (top view) -->
+    <symbol id="i-lily" viewBox="0 0 100 100">
+      <g fill="currentColor" stroke="#e29bb0" stroke-width="1.1" stroke-linejoin="round">
+        <path d="M50 50 C36 34 40 12 50 2 C60 12 64 34 50 50z"/>
+        <path d="M50 50 C36 34 40 12 50 2 C60 12 64 34 50 50z" transform="rotate(60 50 50)"/>
+        <path d="M50 50 C36 34 40 12 50 2 C60 12 64 34 50 50z" transform="rotate(120 50 50)"/>
+        <path d="M50 50 C36 34 40 12 50 2 C60 12 64 34 50 50z" transform="rotate(180 50 50)"/>
+        <path d="M50 50 C36 34 40 12 50 2 C60 12 64 34 50 50z" transform="rotate(240 50 50)"/>
+        <path d="M50 50 C36 34 40 12 50 2 C60 12 64 34 50 50z" transform="rotate(300 50 50)"/>
+      </g>
+      <g stroke="#e29bb0" stroke-width="1" fill="none" opacity=".8" stroke-linecap="round">
+        <path d="M50 46 V14"/><path d="M50 46 V14" transform="rotate(60 50 50)"/><path d="M50 46 V14" transform="rotate(120 50 50)"/>
+        <path d="M50 46 V14" transform="rotate(180 50 50)"/><path d="M50 46 V14" transform="rotate(240 50 50)"/><path d="M50 46 V14" transform="rotate(300 50 50)"/>
+      </g>
+      <g fill="#c4566f" opacity=".7">
+        <circle cx="46" cy="38" r="1"/><circle cx="54" cy="34" r="1"/><circle cx="50" cy="28" r="1"/>
+        <circle cx="62" cy="52" r="1" /><circle cx="66" cy="46" r="1"/><circle cx="38" cy="58" r="1"/><circle cx="34" cy="52" r="1"/>
+      </g>
+      <g stroke="#9a6a3a" stroke-width="1.4" stroke-linecap="round">
+        <path d="M50 50 L50 30"/><path d="M50 50 L68 40"/><path d="M50 50 L68 60"/><path d="M50 50 L50 70"/><path d="M50 50 L32 60"/><path d="M50 50 L32 40"/>
+      </g>
+      <g fill="#c9822e">
+        <circle cx="50" cy="29" r="2.8"/><circle cx="68.5" cy="39.5" r="2.8"/><circle cx="68.5" cy="60.5" r="2.8"/>
+      </g>
+      <circle cx="50" cy="50" r="4" fill="#f4e9a8"/>
+    </symbol>
+    <symbol id="i-lily-stem" viewBox="0 0 100 170">
+      <path d="M50 74 C47 106 53 138 50 168" stroke="#7d9a6a" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+      <path d="M50 148 C28 140 18 118 20 96 C38 104 50 122 50 148z" fill="#8fae7a"/>
+      <path d="M50 156 C72 146 82 124 80 104 C62 112 50 130 50 156z" fill="#7d9a6a"/>
+      <use href="#i-lily" x="4" y="-4" width="92" height="92"/>
+    </symbol>
+
+    <symbol id="i-coffee" viewBox="0 0 90 84">
+      <path d="M30 14c-5 6 5 9 0 16M43 8c-5 6 5 9 0 16M56 14c-5 6 5 9 0 16" stroke="#c9a0a8" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="44" cy="74" rx="36" ry="6" fill="#f7c9d4" stroke="#7a2338" stroke-width="2.2"/>
+      <path d="M16 38h56v14c0 14-11 22-28 22S16 66 16 52z" fill="#fffaf0" stroke="#7a2338" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M72 42h7c7 0 10 5 10 10s-5 10-12 10h-6" fill="none" stroke="#7a2338" stroke-width="2.6"/>
+      <ellipse cx="44" cy="38" rx="28" ry="6" fill="#c98f78" stroke="#7a2338" stroke-width="2.6"/>
+      <path d="M44 41c-8-3.500-10-6-7.500-8.200 2.200-1.800 5 0 7.500 2.500 2.500-2.500 5.300-4.300 7.500-2.500C54 35 52 37.500 44 41z" fill="#fff3e6"/>
+      <path d="M26 48 q2 10 10 14" stroke="#f7c9d4" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+    </symbol>
+
+    <symbol id="i-cake" viewBox="0 0 100 104">
+      <ellipse cx="50" cy="94" rx="44" ry="6" fill="#f3c6d0"/>
+      <rect x="14" y="62" width="72" height="30" rx="7" fill="#fff4f6" stroke="#7a2338" stroke-width="2.5"/>
+      <rect x="25" y="38" width="50" height="26" rx="7" fill="#f8d3dc" stroke="#7a2338" stroke-width="2.5"/>
+      <path d="M14 72 q6 8 11 0 t11 0 t11 0 t11 0 t11 0 t11 0 t6 0" fill="none" stroke="#eba5b7" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M25 47 q5 7 10 0 t10 0 t10 0 t10 0" fill="none" stroke="#e48ba3" stroke-width="3.2" stroke-linecap="round"/>
+      <rect x="47.500" y="22" width="5" height="17" rx="1.500" fill="#fff3b0" stroke="#7a2338" stroke-width="1.600"/>
+      <path d="M50 8c5 6 4 11 0 12.500-4-1.500-5-6.500 0-12.500z" fill="#ffd36e" stroke="#e8a04a" stroke-width="1"/>
+      <circle cx="35" cy="36" r="3.300" fill="#b3263e"/><circle cx="65" cy="36" r="3.300" fill="#b3263e"/>
+      <circle cx="26" cy="82" r="2.200" fill="#f4b6c6"/><circle cx="50" cy="84" r="2.200" fill="#f4b6c6"/><circle cx="74" cy="82" r="2.200" fill="#f4b6c6"/>
+    </symbol>
+
+    <symbol id="i-hat" viewBox="0 0 64 84">
+      <path d="M32 14 L58 74 H6z" fill="#f6bccb" stroke="#7a2338" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M20 46 L44 40 M13 62 L51 62" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 7" opacity=".9"/>
+      <g fill="#fde7ec" stroke="#7a2338" stroke-width="1.8">
+        <circle cx="32" cy="9" r="7"/>
+        <circle cx="10" cy="74" r="5.500"/><circle cx="21" cy="75" r="5.500"/><circle cx="32" cy="76" r="5.500"/><circle cx="43" cy="75" r="5.500"/><circle cx="54" cy="74" r="5.500"/>
+      </g>
+      <use href="#i-heart" x="26" y="38" width="12" height="12" style="color:#c8233f"/>
+    </symbol>
+
+    <symbol id="i-bow" viewBox="0 0 80 58">
+      <path d="M40 24 C27 3 4 4 5 23 C6 40 28 37 40 27z" fill="currentColor"/>
+      <path d="M40 24 C53 3 76 4 75 23 C74 40 52 37 40 27z" fill="currentColor"/>
+      <path d="M38 29 L25 55 L34 51 L40 57 L43 31z" fill="currentColor" opacity=".88"/>
+      <path d="M42 29 L55 55 L46 51 L40 57 L37 31z" fill="currentColor" opacity=".88"/>
+      <rect x="32" y="17" width="16" height="15" rx="5.500" fill="currentColor"/>
+      <path d="M12 14 C20 10 28 14 33 22 M68 14 C60 10 52 14 47 22" stroke="#fff" stroke-width="2" fill="none" opacity=".35" stroke-linecap="round"/>
+      <path d="M36 21 v8" stroke="#fff" stroke-width="2" opacity=".3" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-steth" viewBox="0 0 84 104">
+      <path d="M20 8v28c0 15 10 24 22 24s22-9 22-24V8" fill="none" stroke="#6b3a47" stroke-width="4.200" stroke-linecap="round"/>
+      <circle cx="20" cy="7" r="4.500" fill="#6b3a47"/><circle cx="64" cy="7" r="4.500" fill="#6b3a47"/>
+      <path d="M42 60 V74 C42 88 50 94 62 94" fill="none" stroke="#6b3a47" stroke-width="4.200" stroke-linecap="round"/>
+      <circle cx="68" cy="92" r="11" fill="#f1bccb" stroke="#6b3a47" stroke-width="4"/>
+      <circle cx="68" cy="92" r="4.500" fill="#fff" opacity=".7"/>
+    </symbol>
+
+    <symbol id="i-coat" viewBox="0 0 104 116">
+      <path d="M32 8 L52 24 L72 8 L96 24 L100 112 H4 L8 24z" fill="#fffdf8" stroke="#7a2338" stroke-width="2.600" stroke-linejoin="round"/>
+      <path d="M32 8 L52 60 L72 8" fill="none" stroke="#7a2338" stroke-width="2.600" stroke-linejoin="round"/>
+      <path d="M52 60 V112" stroke="#e9c3cd" stroke-width="2"/>
+      <path d="M12 76 h24 v26 H12z M68 76 h24 v26 H68z" fill="none" stroke="#e0b3bf" stroke-width="2.200"/>
+      <circle cx="52" cy="74" r="2.200" fill="#e0b3bf"/><circle cx="52" cy="90" r="2.200" fill="#e0b3bf"/><circle cx="52" cy="104" r="2.200" fill="#e0b3bf"/>
+      <use href="#i-heart" x="22" y="58" width="13" height="13" style="color:#c8233f"/>
+    </symbol>
+
+    <symbol id="i-car" viewBox="0 0 230 96">
+      <ellipse cx="115" cy="86" rx="100" ry="6" fill="#7a2338" opacity=".12"/>
+      <path d="M8 66 C8 55 20 51 36 49 C54 30 80 21 114 21 C142 21 164 31 180 47 C202 49 222 55 222 66 V72 H8z" fill="#f4a3b9" stroke="#7a2338" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M62 47 C76 35 94 30 114 30 C134 30 150 36 162 47z" fill="#eaf4f8" stroke="#7a2338" stroke-width="2.600" stroke-linejoin="round"/>
+      <path d="M114 30 V47" stroke="#7a2338" stroke-width="2.200"/>
+      <path d="M20 58 C60 52 150 52 212 58" stroke="#fff" stroke-width="2.400" fill="none" opacity=".45" stroke-linecap="round"/>
+      <rect x="8" y="58" width="9" height="6" rx="2" fill="#c8233f"/>
+      <ellipse cx="212" cy="58" rx="7" ry="4.500" fill="#fff3b0" stroke="#7a2338" stroke-width="1.600"/>
+      <g><circle cx="60" cy="72" r="16" fill="#4a2a33"/><circle cx="60" cy="72" r="8" fill="#f7dce3"/><circle cx="60" cy="72" r="2.500" fill="#7a2338"/></g>
+      <g><circle cx="170" cy="72" r="16" fill="#4a2a33"/><circle cx="170" cy="72" r="8" fill="#f7dce3"/><circle cx="170" cy="72" r="2.500" fill="#7a2338"/></g>
+    </symbol>
+
+    <symbol id="i-clip" viewBox="0 0 26 60">
+      <path d="M18 18 V44 A5 5 0 0 1 8 44 V14 A8 8 0 0 1 24 14 V46 A11 11 0 0 1 2 46 V20" fill="none" stroke="#c79aa4" stroke-width="2.400" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-balloon" viewBox="0 0 50 90">
+      <path d="M25 4 C42 4 48 20 44 34 C40 46 30 54 25 56 C20 54 10 46 6 34 C2 20 8 4 25 4z" fill="currentColor"/>
+      <path d="M22 56 L25 62 L28 56z" fill="currentColor"/>
+      <path d="M25 62 C20 70 30 76 25 88" stroke="#b9889a" stroke-width="1.600" fill="none"/>
+      <path d="M14 16 C16 11 21 9 25 9" stroke="#fff" stroke-width="3" fill="none" opacity=".5" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- floating hearts and stars are injected here -->
+<div id="fx-float" aria-hidden="true"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<!-- =====================================================================
+     MUSIC — put your file at birthday-song.mp3
+     ===================================================================== -->
+<audio id="bgm" loop preload="auto" src="birthday-song.mp3"></audio>
+
+<div class="music-ui" role="group" aria-label="Music controls">
+  <button type="button" id="btn-music" class="music-btn" aria-pressed="false" aria-label="Play music" title="Play / pause music">
+    <svg class="ico ico-note" aria-hidden="true"><use href="#i-note"/></svg>
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <button type="button" id="btn-mute" class="music-btn music-btn--small" aria-pressed="false" aria-label="Mute music" title="Mute / unmute">
+    <svg class="ico" aria-hidden="true"><use id="mute-use" href="#i-speaker"/></svg>
+  </button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- =====================================================================
+     THE BOOK — five spreads. They all live in this one HTML file so the
+     page never reloads and the music keeps playing between pages.
+     ===================================================================== -->
+<main id="book">
+
+  <!-- ===================== PAGE 1 · THE BIRTHDAY ENTRANCE ===================== -->
+  <section class="spread page-cover" id="page-1" data-page="1" aria-label="Page 1 — The birthday entrance" tabindex="-1">
+    <div class="cover-bg-sparkles" aria-hidden="true"></div>
+
+    <div class="cover-wrap">
+      <article class="journal" id="journal">
+        <span class="journal-stitch" aria-hidden="true"></span>
+        <div class="journal-lace" aria-hidden="true"></div>
+        <svg class="journal-bow" aria-hidden="true"><use href="#i-bow"/></svg>
+
+        <svg class="corner-flower cf-tl" aria-hidden="true"><use href="#i-tulip"/></svg>
+        <svg class="corner-flower cf-tr" aria-hidden="true"><use href="#i-lily-stem"/></svg>
+
+        <header class="plate">
+          <p class="plate-for">a little book made for</p>
+          <h1 class="her-name" data-bind="Rayhouna">Rayhouna</h1>
+          <div class="pearls" aria-hidden="true"></div>
+          <h2 class="book-title">A Little Book About You</h2>
+          <p class="hb">Happy 23rd Birthday, my beautiful girl!</p>
+        </header>
+
+        <form class="date-card" id="date-form" autocomplete="off" novalidate>
+          <label class="date-label" for="bday-input">Enter your birthday to open your book</label>
+          <div class="date-row">
+           <input id="bday-input" name="birthday" type="text" inputmode="numeric" maxlength="14"
+                   placeholder="DD / MM / YYYY" aria-describedby="date-msg" aria-label="Your birthday, day month year" enterkeyhint="go">
+            <button type="submit" class="btn btn-rose" id="date-btn">Open <span aria-hidden="true">♡</span></button>
+          </div>
+          <p class="date-msg" id="date-msg" role="alert" aria-live="assertive"></p>
+        </form>
+
+        <div class="cover-row">
+          <div class="cover-cake" aria-hidden="true">
+          <svg class="cake-svg"><use href="#i-cake"/></svg>
+          <svg class="cake-star s1"><use href="#i-star"/></svg>
+          <svg class="cake-star s2"><use href="#i-star"/></svg>
+          <svg class="cake-star s3"><use href="#i-heart"/></svg>
+        </div>
+
+        <div class="envelope" id="envelope" aria-hidden="true">
+          <div class="env-back"></div>
+          <div class="env-letter"><span>Happy<br>Birthday</span><svg><use href="#i-heart"/></svg></div>
+          <div class="env-front"></div>
+          <div class="env-flap"></div>
+          <div class="env-seal"><svg><use href="#i-heart"/></svg></div>
+        </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE 2 · ONCE UPON A DECEMBER DAY ===================== -->
+  <section class="spread page-childhood" id="page-2" data-page="2" aria-label="Page 2 — Once upon a December day" tabindex="-1" hidden>
+    <div class="page-inner">
+
+      <header class="spread-head reveal">
+        <p class="kicker">page two · where it all began</p>
+        <h2 class="title">Once Upon a December Day</h2>
+        <div class="pearls" aria-hidden="true"></div>
+      </header>
+
+      <div class="sheet sheet--cream torn-bottom">
+        <div class="collage collage--childhood">
+
+          <svg class="sticker st-cake" aria-hidden="true"><use href="#i-cake"/></svg>
+          <svg class="sticker st-hat" aria-hidden="true"><use href="#i-hat"/></svg>
+          <svg class="sticker st-star a" aria-hidden="true"><use href="#i-star"/></svg>
+          <svg class="sticker st-star b" aria-hidden="true"><use href="#i-star"/></svg>
+          <svg class="sticker st-star c" aria-hidden="true"><use href="#i-heart"/></svg>
+          <svg class="sticker st-balloon" aria-hidden="true"><use href="#i-balloon"/></svg>
+
+          <!-- PHOTO SLOTS: replace the files in  (same names) to change a picture -->
+          <figure class="polaroid c-hat1 reveal" style="--r:-3.5deg;--d:.05s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:1"><img class="ph" src="childhood-01-birthday-hat.jpg" alt="Baby photo with a pink birthday hat" loading="lazy" decoding="async"></div>
+            <figcaption>my tiny birthday princess</figcaption>
+          </figure>
+
+          <figure class="polaroid polaroid--gingham c-hat2 reveal" style="--r:3deg;--d:.2s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:1"><img class="ph" src="childhood-02-birthday-hat.jpg" alt="Little girl with a pink birthday hat" loading="lazy" decoding="async"></div>
+            <figcaption>same sparkle, even then ✦</figcaption>
+          </figure>
+
+          <figure class="polaroid polaroid--frame c-portrait reveal" style="--r:2.5deg;--d:.1s">
+            <span class="tape tape-corner"></span>
+            <div class="photo" style="--ar:.8"><img class="ph" src="childhood-03-portrait.jpg" alt="Childhood portrait in a framed photo" loading="lazy" decoding="async"></div>
+            <figcaption>a little queen, all dressed up</figcaption>
+          </figure>
+
+          <figure class="polaroid c-chair reveal" style="--r:-2.5deg;--d:.2s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:1"><img class="ph" src="childhood-04-baby-chair.jpg" alt="Baby sitting on a golden chair" loading="lazy" decoding="async"></div>
+            <figcaption>those curious eyes</figcaption>
+          </figure>
+
+          <figure class="polaroid c-shades reveal" style="--r:3.5deg;--d:.3s">
+            <span class="tape tape-corner"></span>
+            <div class="photo" style="--ar:1"><img class="ph" src="childhood-06-sunglasses.jpg" alt="Little girl in sunglasses smiling" loading="lazy" decoding="async"></div>
+            <figcaption>too cool for school</figcaption>
+          </figure>
+
+          <figure class="polaroid c-giggles reveal" style="--r:-3deg;--d:.1s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:.9"><img class="ph" src="childhood-05-giggles.jpg" alt="Baby in a red dress, mid-drama" loading="lazy" decoding="async"></div>
+            <figcaption>some days were just dramatic</figcaption>
+          </figure>
+
+          <figure class="polaroid c-cat reveal" style="--r:2deg;--d:.25s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:.95"><img class="ph" src="childhood-07-with-cat.jpg" alt="Baby girl cuddled up with a cat" loading="lazy" decoding="async"></div>
+            <figcaption>best friends with the cat</figcaption>
+          </figure>
+
+          <aside class="note-card c-note reveal" style="--r:-1.5deg;--d:.35s">
+            <svg class="note-clip" aria-hidden="true"><use href="#i-clip"/></svg>
+            <p>Every story has a beginning,<br>and yours started with<br><em>a very big smile.</em></p>
+          </aside>
+        </div>
+
+        <blockquote class="story-quote reveal">
+          <svg class="quote-heart" aria-hidden="true"><use href="#i-heart"/></svg>
+          <p>Once upon a December day, a beautiful little girl came into this world. And look at the wonderful woman she is becoming.</p>
+          <div class="then-now">
+            <figure class="polaroid polaroid--small" style="--r:-3deg">
+              <span class="tape tape-top"></span>
+              <div class="photo" style="--ar:.78;--pos:center 18%"><img class="ph" src="childhood-01-birthday-hat.jpg" alt="Then" loading="lazy" decoding="async"></div>
+              <figcaption>then</figcaption>
+            </figure>
+            <svg class="arrow-heart" aria-hidden="true"><use href="#i-heart"/></svg>
+            <figure class="polaroid polaroid--small" style="--r:3deg">
+              <span class="tape tape-top"></span>
+              <div class="photo" style="--ar:.78;--pos:center 20%"><img class="ph" src="her-now-01.jpg" alt="Now" loading="lazy" decoding="async"></div>
+              <figcaption>now ✦</figcaption>
+            </figure>
+          </div>
+        </blockquote>
+      </div>
+
+      <button type="button" class="turn-btn" data-go="next">Turn the page <span aria-hidden="true">→</span></button>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE 3 · A LETTER FROM ME TO YOU ===================== -->
+  <section class="spread page-letter" id="page-3" data-page="3" aria-label="Page 3 — A letter from me to you" tabindex="-1" hidden>
+    <div class="page-inner">
+
+      <header class="spread-head reveal">
+        <p class="kicker">page three · open with a cup of coffee</p>
+        <h2 class="title">A Letter From Me To You</h2>
+        <div class="pearls" aria-hidden="true"></div>
+      </header>
+
+      <div class="letter-stage">
+        <svg class="deco tulip-l sway" aria-hidden="true"><use href="#i-tulip"/></svg>
+        <svg class="deco tulip-l2 sway" aria-hidden="true"><use href="#i-tulip"/></svg>
+        <svg class="deco lily-r sway" aria-hidden="true"><use href="#i-lily-stem"/></svg>
+        <svg class="deco lily-r2 sway" aria-hidden="true"><use href="#i-lily-stem"/></svg>
+        <svg class="deco heart-d h1" aria-hidden="true"><use href="#i-heart"/></svg>
+        <svg class="deco heart-d h2" aria-hidden="true"><use href="#i-heart"/></svg>
+        <svg class="deco heart-d h3" aria-hidden="true"><use href="#i-heart"/></svg>
+
+        <div class="envelope-open">
+          <div class="eo-flap" aria-hidden="true"></div>
+
+          <article class="letter-paper" aria-label="Letter">
+            <span class="tape tape-top"></span>
+            <svg class="letter-bow" aria-hidden="true"><use href="#i-bow"/></svg>
+
+            <p class="letter-hello l-line reveal">Dear <span data-bind="Rayhouna">Rayhouna</span>,</p>
+
+            <p class="l-line reveal">Happy 23rd birthday, beautiful! I wanted to give you something real, not just a message you scroll past, so I made you a little book instead. Every page has a piece of you in it.</p>
+
+            <p class="l-line reveal">I still smile when I think about 2021, the year we became friends. I had no idea how much room you would take up in my heart. You became my person, my safe place, my favorite company over a cup of coffee, and one of the greatest blessings in my life.</p>
+
+            <p class="l-line reveal">Our friendship is so special to me. We have shared so many little moments, even getting our driving licenses together, and somehow the ordinary days with you always turned into favorite memories.</p>
+
+            <p class="l-line reveal">I am so proud of the woman you are becoming. You are strong and confident, yet so soft-hearted, and that is rare. I admire your kindness, your ambition, and the way you keep walking toward your dream even when it is hard. Studying medicine is not easy, and you carry it with so much grace. You are a wonderful older sister who looks after everyone, so today I hope you let yourself be looked after too.</p>
+
+            <p class="l-line reveal">I pray that Allah makes your studies easy, fills your path with barakah, and helps you achieve every single dream in your heart. I pray He gives you patience on the long nights and joy on the good days. And I cannot wait for the day I get to proudly call you <strong>“Doctor.”</strong></p>
+
+            <p class="l-line reveal">Please never lose your beautiful personality: your softness, your strength, your love for pink things, tulips, and coffee. The world needs more of you, exactly as you are.</p>
+
+            <p class="l-line reveal">I love you, I appreciate you, and I am so grateful for you.</p>
+
+            <div class="letter-sign reveal">
+              <p class="l-with">With all my love,</p>
+              <p class="l-name" data-bind="malek">malek</p>
+              <p class="l-ps">P.S. Keep dreaming about that pink Porsche. I will be the one in the passenger seat, holding the coffee.</p>
+              <svg class="letter-coffee sway-soft" aria-hidden="true"><use href="#i-coffee"/></svg>
+            </div>
+          </article>
+
+          <div class="eo-pocket" aria-hidden="true">
+            <div class="wax-seal"><svg><use href="#i-heart"/></svg></div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="turn-btn" data-go="next">Turn the page <span aria-hidden="true">→</span></button>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE 4 · OUR LITTLE WORLD ===================== -->
+  <section class="spread page-friends" id="page-4" data-page="4" aria-label="Page 4 — Our little world" tabindex="-1" hidden>
+    <div class="page-inner">
+
+      <header class="spread-head reveal">
+        <p class="kicker kicker--light">page four · friendship memories</p>
+        <h2 class="title title--cream">Our Little World</h2>
+        <div class="pearls" aria-hidden="true"></div>
+      </header>
+
+      <!-- Spread A · the beginning -->
+      <div class="sheet sheet--cream torn-top torn-bottom friends-a">
+        <div class="stamp reveal" style="--r:6deg" aria-hidden="true">
+          <span class="stamp-top">est.</span><strong>2021</strong><span class="stamp-bot">best friends</span>
+        </div>
+        <svg class="sticker st-heart-a" aria-hidden="true"><use href="#i-heart"/></svg>
+        <svg class="sticker st-star-a" aria-hidden="true"><use href="#i-star"/></svg>
+
+        <h3 class="section-script reveal">Since 2021, and counting...</h3>
+        <p class="section-sub reveal">Where a friendship became a little world of our own.</p>
+
+        <div class="grid-a">
+          <figure class="polaroid fa-1 reveal" style="--r:-3deg;--d:.05s">
+            <span class="tape tape-top"></span>
+            <svg class="clip" aria-hidden="true"><use href="#i-clip"/></svg>
+            <div class="photo" style="--ar:1"><img class="ph" src="us-01-three-of-us.jpg" alt="Friends smiling together in the garden" loading="lazy" decoding="async"></div>
+            <figcaption>One of my favorite memories.</figcaption>
+          </figure>
+          <figure class="polaroid polaroid--gingham fa-2 reveal" style="--r:2.5deg;--d:.2s">
+            <span class="tape tape-corner"></span>
+            <div class="photo" style="--ar:1"><img class="ph" src="us-02-garden.jpg" alt="Two friends sitting together on a picnic blanket" loading="lazy" decoding="async"></div>
+            <figcaption>2021 · where it all began</figcaption>
+          </figure>
+          <figure class="polaroid fa-3 reveal" style="--r:-2deg;--d:.3s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:1"><img class="ph" src="us-03-sunny.jpg" alt="Friends posing in the sunshine" loading="lazy" decoding="async"></div>
+            <figcaption>silly faces</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Spread B · a little collection of us -->
+      <div class="sheet sheet--notebook friends-b">
+        <h3 class="section-script reveal">A little collection of us</h3>
+        <p class="section-sub reveal">Pictures, picnics, and a lot of laughing.</p>
+
+        <div class="grid-b">
+          <figure class="polaroid polaroid--frame fb-wide reveal" style="--r:-1.5deg;--d:.05s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:1.6"><img class="ph" src="us-04-autumn.jpg" alt="Friends lying together under an autumn tree" loading="lazy" decoding="async"></div>
+            <figcaption>golden leaves, golden days</figcaption>
+          </figure>
+
+          <!-- vintage photo strip -->
+          <div class="photo-strip reveal" style="--r:3deg;--d:.2s" aria-label="Photo strip">
+            <div class="strip-frame"><img class="ph" src="us-07-balloon.jpg" alt="Friend holding a white balloon" loading="lazy" decoding="async"></div>
+            <div class="strip-frame"><img class="ph" src="us-08-picnic-corner.jpg" alt="Friend relaxing on a picnic blanket" loading="lazy" decoding="async"></div>
+            <div class="strip-frame"><img class="ph" src="us-09-card-game.jpg" alt="A card game on the picnic blanket" loading="lazy" decoding="async"></div>
+            <span class="strip-cap">picnic days</span>
+          </div>
+
+          <figure class="polaroid polaroid--gingham fb-sq reveal" style="--r:2deg;--d:.15s">
+            <span class="tape tape-corner"></span>
+            <svg class="clip" aria-hidden="true"><use href="#i-clip"/></svg>
+            <div class="photo" style="--ar:1"><img class="ph" src="us-06-picnic-cake.jpg" alt="Two friends at a picnic with a balloon and a cake" loading="lazy" decoding="async" style="object-position:center 60%"></div>
+            <figcaption>cake, balloons &amp; us</figcaption>
+          </figure>
+
+          <figure class="camera-frame fb-wide2 reveal" style="--r:-2deg;--d:.25s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:1.6"><img class="ph" src="us-05-white-coats.jpg" alt="Two friends in white coats taking a selfie" loading="lazy" decoding="async"></div>
+            <figcaption>future doctors, even then</figcaption>
+          </figure>
+
+          <aside class="note-card fb-note reveal" style="--r:2deg;--d:.3s">
+            <svg class="note-clip" aria-hidden="true"><use href="#i-clip"/></svg>
+            <p>More memories<br>waiting to happen.</p>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Spread C · driving licenses -->
+      <div class="sheet sheet--blush torn-top torn-bottom friends-c">
+        <svg class="sticker st-car" aria-hidden="true"><use href="#i-car"/></svg>
+        <h3 class="section-script reveal">We got our driving licenses together</h3>
+        <p class="section-sub reveal">Two girls, one road ahead, and snacks in the car.</p>
+
+        <div class="grid-c">
+          <!-- Put your two license photos here: driving-01.jpg and driving-02.jpg -->
+          <figure class="polaroid fc-1 reveal" style="--r:-3deg;--d:.05s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:1"><img class="ph" src="driving-01.jpg" alt="Driving license memory, photo one" loading="lazy" decoding="async"></div>
+            <figcaption>the day we passed</figcaption>
+          </figure>
+
+          <div class="club-card reveal" style="--r:1.5deg;--d:.2s">
+            <p class="club-top">The Driving Club</p>
+            <p class="club-members"><span data-bind="Ryhouna">Ryhouna</span><b>&amp;</b><span data-bind="Malek">Malek</span></p>
+            <p class="club-status">Status: licensed &amp; unstoppable</p>
+            <svg class="club-heart" aria-hidden="true"><use href="#i-heart"/></svg>
+          </div>
+
+          <figure class="polaroid polaroid--gingham fc-2 reveal" style="--r:3deg;--d:.3s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:1"><img class="ph" src="driving-02.jpg" alt="Driving license memory, photo two" loading="lazy" decoding="async"></div>
+            <figcaption>the adventures are never over</figcaption>
+          </figure>
+        </div>
+
+        <div class="ribbon-banner reveal"><span>The adventures are never over.</span></div>
+      </div>
+
+      <button type="button" class="turn-btn turn-btn--light" data-go="next">Turn the page <span aria-hidden="true">→</span></button>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE 5 · THE GIRL WHO IS GOING PLACES ===================== -->
+  <section class="spread page-future" id="page-5" data-page="5" aria-label="Page 5 — The girl who is going places" tabindex="-1" hidden>
+    <div class="page-inner">
+
+      <header class="spread-head reveal">
+        <p class="kicker">page five · the last spread</p>
+        <h2 class="title">The Girl Who Is Going Places</h2>
+        <div class="pearls" aria-hidden="true"></div>
+      </header>
+
+      <!-- 1 · 23 reasons -->
+      <section class="block block-reasons" aria-labelledby="h-reasons">
+        <h3 class="section-script reveal" id="h-reasons">23 Reasons Why You Are Special</h3>
+        <ol class="reasons" id="reasons-list"></ol>
+      </section>
+
+      <!-- 2 · future doctor -->
+      <section class="block block-doctor sheet sheet--cream torn-top torn-bottom" aria-labelledby="h-doctor">
+        <h3 class="section-script reveal" id="h-doctor">Future Doctor</h3>
+
+        <div class="doctor-grid">
+          <figure class="polaroid fd-1 reveal" style="--r:-3deg;--d:.05s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:.78;--pos:center 20%"><img class="ph" src="future-doctor-01.jpg" alt="Medical student with a stethoscope" loading="lazy" decoding="async"></div>
+            <figcaption>already looks the part</figcaption>
+          </figure>
+
+          <div class="doctor-art reveal" style="--d:.2s">
+            <div class="sticky-note"><span>Future Dr.</span><b data-bind="herName">Her Name</b></div>
+            <div class="doctor-icons" aria-hidden="true">
+              <svg class="coat"><use href="#i-coat"/></svg>
+              <svg class="steth sway-soft"><use href="#i-steth"/></svg>
+              <svg class="tiny-heart"><use href="#i-heart"/></svg>
+            </div>
+          </div>
+
+          <figure class="polaroid fd-2 reveal" style="--r:3deg;--d:.3s">
+            <span class="tape tape-top"></span>
+            <div class="photo" style="--ar:.78;--pos:center 20%"><img class="ph" src="future-doctor-02.jpg" alt="Medical student in scrubs with a stethoscope" loading="lazy" decoding="async"></div>
+            <figcaption>dr. in progress ♡</figcaption>
+          </figure>
+        </div>
+
+        <p class="doctor-msg reveal">One day, a patient will feel calmer just because you walked into the room. That is what a soft heart and a strong mind can do together. Keep going, my love. The white coat is waiting for you, and so am I, with a coffee in hand.</p>
+      </section>
+
+      <!-- 3 · little things you love -->
+      <section class="block block-things" aria-labelledby="h-things">
+        <h3 class="section-script reveal" id="h-things">Little Things You Love</h3>
+        <div class="things">
+          <div class="thing reveal" style="--r:-2deg;--d:.05s">
+            <svg class="thing-ico" aria-hidden="true"><use href="#i-coffee"/></svg>
+            <h4>Coffee</h4><p>always, and then one more</p>
+          </div>
+          <div class="thing reveal" style="--r:1.5deg;--d:.15s">
+            <div class="thing-flowers tulips" aria-hidden="true">
+              <svg class="sway" style="color:#f08aa6"><use href="#i-tulip"/></svg>
+              <svg class="sway" style="color:#f6b3c4;animation-delay:-1.2s"><use href="#i-tulip"/></svg>
+              <svg class="sway" style="color:#e06b8b;animation-delay:-2.4s"><use href="#i-tulip"/></svg>
+            </div>
+            <h4>Tulips</h4><p>soft petals, strong stems</p>
+          </div>
+          <div class="thing reveal" style="--r:-1.5deg;--d:.25s">
+            <svg class="thing-ico lily sway" style="color:#fff0f4" aria-hidden="true"><use href="#i-lily-stem"/></svg>
+            <h4>Lilies</h4><p>graceful, just like you</p>
+          </div>
+          <div class="thing reveal" style="--r:2deg;--d:.35s">
+            <div class="swatches" aria-hidden="true"><i style="--c:#fde3ea"></i><i style="--c:#f9c6d3"></i><i style="--c:#f2a2b8"></i><i style="--c:#d98ea2"></i></div>
+            <h4>Soft Pink</h4><p>the color of everything lovely</p>
+          </div>
+          <div class="thing thing--wide reveal" style="--r:-1deg;--d:.45s">
+            <svg class="thing-car" aria-hidden="true"><use href="#i-car"/></svg>
+            <h4>The Pink Porsche</h4><p>a dream with a license plate. We have our licenses. Now we just need the car.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 · birthday wish -->
+      <section class="block block-wish" aria-labelledby="h-wish">
+        <div class="wish-card reveal">
+          <svg class="wish-bow" aria-hidden="true"><use href="#i-bow"/></svg>
+          <h3 class="wish-title" id="h-wish">A Birthday Wish</h3>
+          <ul class="wish-chips" aria-label="Wishes">
+            <li>Happiness</li><li>Success</li><li>Health</li><li>Love</li><li>Beautiful achievements</li>
+          </ul>
+          <p class="wish-text">May Allah bless every step you take, open every door you dream of, and make you proud of the woman you are becoming. Your story is only beginning.</p>
+          <svg class="wish-flower wf-l sway" aria-hidden="true"><use href="#i-tulip"/></svg>
+          <svg class="wish-flower wf-r sway" aria-hidden="true"><use href="#i-lily-stem"/></svg>
+        </div>
+      </section>
+
+      <!-- 5 · the final surprise -->
+      <section class="block block-final" aria-labelledby="h-final">
+        <h3 class="sr-only" id="h-final">The final surprise</h3>
+        <button type="button" class="final-env" id="final-btn" aria-expanded="false" aria-controls="final-msg">
+          <span class="fe-back"></span>
+          <span class="fe-card" id="final-msg">
+            <span class="fe-card-in" id="final-card" aria-live="polite">
+              No matter where life takes us, I hope you always know how loved, appreciated, and special you are.
+              <b>Happy 23rd Birthday, my best girl!</b>
+            </span>
+          </span>
+          <span class="fe-front"></span>
+          <span class="fe-flap"></span>
+          <span class="fe-seal"><svg><use href="#i-heart"/></svg></span>
+          <span class="fe-label" id="final-label">One Last Thing...</span>
+        </button>
+        <p class="final-hint" id="final-hint">tap the envelope</p>
+      </section>
+
+      <footer class="book-end">
+        <div class="pearls" aria-hidden="true"></div>
+        <p class="script-sm">made with love · 20.12.2026</p>
+        <button type="button" class="turn-btn" data-go="0">Back to the cover <span aria-hidden="true">↺</span></button>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<!-- =====================================================================
+     PAGE NAVIGATION (shown once the birthday has been entered)
+     ===================================================================== -->
+<nav id="pagenav" aria-label="Book pages">
+  <button type="button" class="nav-arrow" id="nav-prev" aria-label="Previous page"><svg class="ico" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+  <ol class="nav-tabs">
+    <li><button type="button" data-tab="0"><span class="n">1</span><span class="l">Cover</span></button></li>
+    <li><button type="button" data-tab="1"><span class="n">2</span><span class="l">December</span></button></li>
+    <li><button type="button" data-tab="2"><span class="n">3</span><span class="l">Letter</span></button></li>
+    <li><button type="button" data-tab="3"><span class="n">4</span><span class="l">Our World</span></button></li>
+    <li><button type="button" data-tab="4"><span class="n">5</span><span class="l">Going Places</span></button></li>
+  </ol>
+  <button type="button" class="nav-arrow" id="nav-next" aria-label="Next page"><svg class="ico" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+</nav>
+
+<noscript><p class="noscript">This little book needs JavaScript to open. Please turn it on ♡</p></noscript>
+<script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <g id="fl">
+      <g fill="#f0a3b8">
+        <ellipse cx="0" cy="-10" rx="6.5" ry="10"/>
+        <ellipse cx="0" cy="-10" rx="6.5" ry="10" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-10" rx="6.5" ry="10" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-10" rx="6.5" ry="10" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-10" rx="6.5" ry="10" transform="rotate(288)"/>
+      </g>
+      <circle r="4.2" fill="#fff3c9"/>
+      <circle r="1.4" fill="#e8b45f"/>
+    </g>
+    <g id="bud"><circle r="3.2" fill="#e98aa5"/><circle r="1.2" cx="-1" cy="-1" fill="#fbd0dc"/></g>
+    <path id="lf" d="M0 0 C7 -9 19 -9 26 0 C19 9 7 9 0 0z" fill="#b6cba3" opacity=".85"/>
+  </defs>
+  <rect width="200" height="200" fill="#f9dbe3"/>
+  <g opacity=".95">
+    <use href="#lf" transform="translate(52 44) rotate(-30)"/>
+    <use href="#lf" transform="translate(52 44) rotate(160)"/>
+    <use href="#fl" transform="translate(46 40) scale(1.15)"/>
+    <use href="#lf" transform="translate(152 142) rotate(20)"/>
+    <use href="#lf" transform="translate(152 142) rotate(200)"/>
+    <use href="#fl" transform="translate(150 140) scale(1.15)"/>
+    <use href="#fl" transform="translate(150 36) scale(.7) rotate(20)"/>
+    <use href="#fl" transform="translate(44 150) scale(.7) rotate(-15)"/>
+    <use href="#bud" transform="translate(100 90)"/>
+    <use href="#bud" transform="translate(10 100)"/>
+    <use href="#bud" transform="translate(190 100)"/>
+    <use href="#bud" transform="translate(100 -4)"/>
+    <use href="#bud" transform="translate(100 196)"/>
+    <use href="#bud" transform="translate(112 118) scale(.7)"/>
+    <use href="#bud" transform="translate(84 70) scale(.7)"/>
+  </g>
+</svg>
